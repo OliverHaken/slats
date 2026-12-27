@@ -116,8 +116,7 @@ function handlePointer(event) {
 }
 
 function currentGrowthSpeed() {
-  const easing = 1 - Math.exp(-score * 0.03);
-  return (1.9 + 1.2 * easing) * 60;
+return (1.9 + 0.036 * score) * 60;
 }
 
 function touchIsOnWhitePart(point, slat) {
