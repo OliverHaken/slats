@@ -226,7 +226,7 @@ private class SlatsGameView(context: android.content.Context) : View(context) {
     }
 
     private fun currentGrowthSpeed(): Float {
-        return 1.9 + 0.036 * score.toDouble()
+    return ((1.9 + 0.036 * score) * density).toFloat()
     }
 
     private fun advanceGame() {
