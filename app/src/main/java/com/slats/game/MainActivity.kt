@@ -226,8 +226,7 @@ private class SlatsGameView(context: android.content.Context) : View(context) {
     }
 
     private fun currentGrowthSpeed(): Float {
-        val easing = 1.0 - exp(-score.toDouble() * 0.03)
-        return ((1.9 + (1.2 * easing)) * density).toFloat()
+    return ((1.9 + 0.036 * score) * density).toFloat()
     }
 
     private fun advanceGame() {
